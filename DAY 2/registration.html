@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+
+<body>
+
+<div class="container">
+
+    
+
+<h1>Student Registration Form</h1>
+
+<form>
+
+<label>Full_Name</label>
+<input type="text" placeholder="Enter your name">
+<script> 
+if(!isFinite(document.getElementById("name").value)){
+    alert("Please enter a valid name");
+}
+</script>
+
+<label>Username</label>
+<input type="text" placeholder="Enter your username">
+
+<label>Password</label>
+<input type="password" placeholder="Enter your password">
+
+<label>Confirm Password</label>
+<input type="password" placeholder="Confirm your password">
+
+<label>Email</label>
+<input type="email" placeholder="Enter email">
+
+<label> Contact Number</label>
+<input type="text" placeholder="Enter phone number">
+
+<label>Gender</label>
+
+<div class="gender">
+<input type="radio" name="gender"> Male
+
+<input type="radio" name="gender"> Female
+</div>
+
+<label>Date of Birth</label>
+<input type="date">
+
+<label>Course</label>
+
+<select>
+<option>Select Course</option>
+<option>B.Tech</option>
+<option>BCA</option>
+<option>B.Sc</option>
+<option>B.Com</option>
+</select>
+
+<label>Address</label>
+
+<textarea rows="4"></textarea>
+
+<label>Skills</label>
+
+<div class="skills">
+<input type="checkbox"> HTML
+<input type="checkbox"> CSS
+<input type="checkbox"> C++
+<input type="checkbox"> Python
+</div>
+
+<button type="submit">Register</button>
+
+</form>
+
+</div>
+
+
+</body>
+
+<footer> <p style="text-align:center;">
+Created by Guru Ansh
+</p></footer>
+</html>
